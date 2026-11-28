@@ -10,8 +10,10 @@
 
 <table>
   <tr>
-    <td align="center" width="450"><img src="https://raw.githubusercontent.com/danielcranney/profileme-dev/28b32812906c347fefc40bc30c5670a2f2003be5/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" title="Python" /><br />Python</td>
-    <td align="center" width="450"><img src="https://raw.githubusercontent.com/danielcranney/profileme-dev/28b32812906c347fefc40bc30c5670a2f2003be5/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" title="C++" /><br />C++</td>
+    <td width="150"></td>
+    <td align="center" width="300"><img src="https://raw.githubusercontent.com/danielcranney/profileme-dev/28b32812906c347fefc40bc30c5670a2f2003be5/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" title="Python" /><br />Python</td>
+    <td align="center" width="300"><img src="https://raw.githubusercontent.com/danielcranney/profileme-dev/28b32812906c347fefc40bc30c5670a2f2003be5/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" title="C++" /><br />C++</td>
+    <td width="150"></td>
   </tr>
 </table>
 
@@ -32,10 +34,12 @@
 
 <table>
   <tr>
-    <td align="center" width="450"><img src="https://raw.githubusercontent.com/danielcranney/profileme-dev/28b32812906c347fefc40bc30c5670a2f2003be5/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" title="Git" /><br />Git</td>
-    <td align="center" width="450"><img src="https://raw.githubusercontent.com/danielcranney/profileme-dev/28b32812906c347fefc40bc30c5670a2f2003be5/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" title="Docker" /><br />Docker</td>
+    <td width="150"></td>
+    <td align="center" width="300"><img src="https://raw.githubusercontent.com/danielcranney/profileme-dev/28b32812906c347fefc40bc30c5670a2f2003be5/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" title="Git" /><br />Git</td>
+    <td align="center" width="300"><img src="https://raw.githubusercontent.com/danielcranney/profileme-dev/28b32812906c347fefc40bc30c5670a2f2003be5/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" title="Docker" /><br />Docker</td>
+    <td width="150"></td>
   </tr>
 </table>
 
 ## Contact
-[LinkedIn](your-link) · [your email](mailto:your-address)
+[LinkedIn Profile](https://www.linkedin.com/in/roman-kana/) · [romankana01@gmail.com](mailto:romankana01@gmail.com)
