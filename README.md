@@ -1,79 +1,41 @@
-<!-- ### Hello there 👋
+# Hey 👋 I'm Roman
 
+- 🧠 Master's student at the Faculty of Mathematics and Physics, Charles University
+- 🌍 Based in Prague, preferably working remotely or hybrid; on-site also works
+- ⚡ Looking for a **part-time ML / AI engineering role** (10–25 h per week), starting as soon as possible alongside my studies
 
-### Using Tools & Technologies
+## Skills
 
-![Windows OS](https://img.shields.io/badge/OS-Windows-blue?style=flat&logo=windows&logoColor=white)
-![VS Code](https://img.shields.io/badge/Editor-VS_Code-blue?style=flat&logo=visual-studio-code&logoColor=white)
+**💻 Languages:**
 
-![Python](https://img.shields.io/badge/Code-Python-2bbc8a?style=flat&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/Code-C++-2bbc8a?style=flat&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Code-Java-2bbc8a?style=flat&logo=java&logoColor=white)
-![JS](https://img.shields.io/badge/Code-JavaScript-2bbc8a?style=flat&logo=javascript&logoColor=white)
-![TS](https://img.shields.io/badge/Code-TypeScript-2bbc8a?style=flat&logo=typescript&logoColor=white)
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/danielcranney/profileme-dev/28b32812906c347fefc40bc30c5670a2f2003be5/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" title="Python" /><br />Python</td>
+    <td align="center"><img src="https://raw.githubusercontent.com/danielcranney/profileme-dev/28b32812906c347fefc40bc30c5670a2f2003be5/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" title="C++" /><br />C++</td>
+  </tr>
+</table>
 
-![Qt](https://img.shields.io/badge/Tools-Qt-red?style=flat&logo=qt&logoColor=white)
+**🧠 ML/AI:**
 
-### Python libraries:
-- Deep Learning: `TensorFlow`
-- Data Analysis: `numpy`, `pandas`
-- Graph plotting: `matplotlib`, `seaborn`
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/danielcranney/profileme-dev/28b32812906c347fefc40bc30c5670a2f2003be5/public/icons/skills/pytorch-colored.svg" width="36" height="36" alt="PyTorch" title="PyTorch" /><br />PyTorch</td>
+    <td align="center"><img src="https://raw.githubusercontent.com/danielcranney/profileme-dev/28b32812906c347fefc40bc30c5670a2f2003be5/public/icons/skills/tensorflow-colored.svg" width="36" height="36" alt="TensorFlow" title="TensorFlow" /><br />TensorFlow</td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/numpy/numpy-original.svg" width="36" height="36" alt="NumPy" title="NumPy" /><br />NumPy</td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pandas-dark.svg" /><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/pandas/pandas-original.svg" width="36" height="36" alt="pandas" title="pandas" /></picture><br />pandas</td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/matplotlib/matplotlib-original.svg" width="36" height="36" alt="Matplotlib" title="Matplotlib" /><br />Matplotlib</td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/seaborn/seaborn-original.svg" width="36" height="36" alt="seaborn" title="seaborn" /><br />seaborn</td>
+  </tr>
+</table>
 
+**🛠️ Tools:**
 
-<!-- 
-**TheRoumn/TheRoumn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/danielcranney/profileme-dev/28b32812906c347fefc40bc30c5670a2f2003be5/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" title="Git" /><br />Git</td>
+    <td align="center"><img src="https://raw.githubusercontent.com/danielcranney/profileme-dev/28b32812906c347fefc40bc30c5670a2f2003be5/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" title="Docker" /><br />Docker</td>
+  </tr>
+</table>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- ⚡ Fun fact: ...
--->
-
-Hey ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Roman Kaňa
-==================================================================================================================================
-
-A Computer Science student at [Faculty of Mathematics and Physics](https://www.mff.cuni.cz/en) - Charles University in [Prague](https://earth.google.com/web/@50.05966965,14.4656239,267.83129006a,59697.3509772d,35y,0h,0t,0r/data=CkcaRRI_CiQweDQ3MGI5MzljMDk3MDc5OGI6MHg0MDBhZjBmNjYxNjQwOTAZDY2CO6sJSUAhS1gbYyfgLEAqBVByYWdhGAIgAToDCgEw)
----------------------------------------------------------------------
-
-*   🌍  I'm based in [Prague](https://earth.google.com/web/@50.05966965,14.4656239,267.83129006a,59697.3509772d,35y,0h,0t,0r/data=CkcaRRI_CiQweDQ3MGI5MzljMDk3MDc5OGI6MHg0MDBhZjBmNjYxNjQwOTAZDY2CO6sJSUAhS1gbYyfgLEAqBVByYWdhGAIgAToDCgEw)
-*   🧠  I'm learning Typescript and Python for my Semestral Project
-*   ⚡  I'm currently looking more into an AI Art and AI Code generating
-*   🎮  And as almost every other programmer I'm also a gamer
-
-### Skills
-  
-<p align="left">
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a>
-  <a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a>
-  <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a>
-  <a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a>
-  <a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" /></a>
-  <a href="https://www.tensorflow.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tensorflow-colored.svg" width="36" height="36" alt="TensorFlow" /></a>
-  <a href="https://www.pytorch.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/pytorch-colored.svg" width="36" height="36" alt="PyTorch" /></a>
-</p>
-
-### Socials
-
-<p align="left">
-<a href="https://discord.com/users/theroumn" target="_blank" rel="noreferrer">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" />
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" />
-<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" />
-</picture>
-</a>
-<a href="https://www.github.com/TheRoumn" target="_blank" rel="noreferrer">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" />
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" />
-<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" />
-</picture>
-</a></p>
+## Contact
+[LinkedIn](your-link) · [your email](mailto:your-address)
