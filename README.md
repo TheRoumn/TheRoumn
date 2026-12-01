@@ -43,3 +43,5 @@
 
 ## Contact
 [LinkedIn Profile](https://www.linkedin.com/in/roman-kana/) · [romankana01@gmail.com](mailto:romankana01@gmail.com)
+
+🚧 Something is in the works… [sneak peek](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
